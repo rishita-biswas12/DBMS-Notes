@@ -16,4 +16,4 @@ Welcome to my DBMS Notes repository.
 
 ## Author
 
-Your Name
+Rishita 
